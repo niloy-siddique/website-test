@@ -1,0 +1,6 @@
+{
+  "name": "NIL — European Garments Buying House & Global Apparel Sourcing",
+  "description": "NIL is an international garments buying house connecting European fashion brands, retailers, and private labels with ethical, high-precision apparel manufacturers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
